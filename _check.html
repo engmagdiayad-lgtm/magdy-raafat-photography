@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magdy Raafat Photography — Weddings, Engagements &amp; Portraits in Cairo</title>
+<meta name="description" content="Wedding, engagement and portrait photography in Cairo by Magdy Raafat. تصوير أفراح وخطوبة وبورتريه — القاهرة.">
+<meta property="og:title" content="Magdy Raafat Photography">
+<meta property="og:description" content="Weddings, engagements and portraits — Cairo.">
+<meta property="og:image" content="https://example.com/images/01-wedding-grand-staircase.jpg">
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --ink:#141414;
+    --muted:#6d6a66;
+    --paper:#fbfaf8;
+    --line:#e3e0da;
+    --gap:12px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1440px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+
+  header{padding:clamp(48px,9vw,110px) 0 clamp(28px,4vw,52px);text-align:center}
+  h1{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:clamp(30px,5vw,50px);
+    letter-spacing:.01em;
+    margin:0 0 14px;
+  }
+  .tagline{margin:0;color:var(--muted);font-size:clamp(13px,1.4vw,15px);letter-spacing:.02em}
+  .tagline .ar{display:block;margin-top:6px;font-size:clamp(14px,1.5vw,16px)}
+
+  .grid{
+    column-count:3;
+    column-gap:var(--gap);
+  }
+  @media (max-width:1000px){ .grid{column-count:2} }
+  @media (max-width:620px){ .grid{column-count:1} }
+
+  .shot{margin:0 0 var(--gap);break-inside:avoid}
+  .open{
+    display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;
+    overflow:hidden;line-height:0;
+  }
+  .open img{
+    width:100%;height:auto;display:block;
+    transition:opacity .25s ease;
+  }
+  .open:hover img{opacity:.9}
+  .open:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+  footer{
+    margin-top:clamp(56px,9vw,120px);
+    padding:clamp(40px,6vw,80px) 0 clamp(44px,6vw,72px);
+    border-top:1px solid var(--line);
+    text-align:center;
+  }
+  .contact-label{color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 18px}
+  .phone{
+    display:inline-block;
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:clamp(24px,3.4vw,34px);
+    text-decoration:none;
+    border-bottom:1px solid transparent;
+    padding-bottom:2px;
+    direction:ltr;
+  }
+  .phone:hover{border-bottom-color:var(--ink)}
+  .links{margin:26px 0 0;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+  .links a{
+    display:inline-block;
+    padding:9px 20px;
+    border:1px solid var(--line);
+    border-radius:999px;
+    text-decoration:none;
+    font-size:14px;
+    color:var(--ink);
+    transition:border-color .2s ease,background .2s ease;
+  }
+  .links a:hover{border-color:var(--ink)}
+  .place{margin:30px 0 0;color:var(--muted);font-size:14px}
+
+  /* lightbox */
+  .lb{
+    position:fixed;inset:0;z-index:50;
+    background:rgba(10,10,10,.96);
+    display:none;
+    align-items:center;justify-content:center;
+    padding:clamp(8px,3vw,40px);
+  }
+  .lb.on{display:flex}
+  .lb img{
+    max-width:100%;max-height:calc(100vh - 2*clamp(8px,3vw,40px));
+    width:auto;height:auto;display:block;
+    box-shadow:0 10px 50px rgba(0,0,0,.5);
+  }
+  .lb button{
+    position:absolute;background:none;border:0;color:#fff;cursor:pointer;
+    font-size:26px;line-height:1;padding:14px;opacity:.65;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  }
+  .lb button:hover,.lb button:focus-visible{opacity:1}
+  .lb .close{top:10px;right:10px;font-size:22px}
+  .lb .prev{left:6px;top:50%;transform:translateY(-50%);font-size:34px}
+  .lb .next{right:6px;top:50%;transform:translateY(-50%);font-size:34px}
+  .lb .count{
+    position:absolute;bottom:14px;left:0;right:0;text-align:center;
+    color:rgba(255,255,255,.6);font-size:12px;letter-spacing:.12em;
+  }
+  body.locked{overflow:hidden}
+  @media (max-width:620px){ .lb .prev,.lb .next{font-size:26px;padding:10px} }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <h1>Magdy Raafat Photography</h1>
+    <p class="tagline">Weddings · Engagements · Portraits — Cairo
+      <span class="ar" dir="rtl">تصوير أفراح وخطوبة وبورتريه — القاهرة</span>
+    </p>
+  </header>
+
+  <main class="grid">
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/01-wedding-grand-staircase.jpg" aria-label="Bride and groom on a grand staircase, wedding photography Cairo">
+          <img src="images/01-wedding-grand-staircase-thumb.jpg" alt="Bride and groom on a grand staircase, wedding photography Cairo" width="1080" height="719" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/02-wedding-backlit-stairs.jpg" aria-label="Bride and groom on a staircase backlit by window light">
+          <img src="images/02-wedding-backlit-stairs-thumb.jpg" alt="Bride and groom on a staircase backlit by window light" width="1080" height="719" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/03-wedding-yellow-tree.jpg" aria-label="Bride and groom under a flowering yellow tree">
+          <img src="images/03-wedding-yellow-tree-thumb.jpg" alt="Bride and groom under a flowering yellow tree" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/04-wedding-sparklers-night.jpg" aria-label="Bride and groom at night with sparklers">
+          <img src="images/04-wedding-sparklers-night-thumb.jpg" alt="Bride and groom at night with sparklers" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/05-wedding-church.jpg" aria-label="Coptic church wedding, bride and groom at the altar">
+          <img src="images/05-wedding-church-thumb.jpg" alt="Coptic church wedding, bride and groom at the altar" width="865" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/06-wedding-altar-candle.jpg" aria-label="Wedding ceremony altar with candlelight">
+          <img src="images/06-wedding-altar-candle-thumb.jpg" alt="Wedding ceremony altar with candlelight" width="1080" height="1078" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/07-wedding-night-flowers.jpg" aria-label="Bride and groom at night among flowers">
+          <img src="images/07-wedding-night-flowers-thumb.jpg" alt="Bride and groom at night among flowers" width="1080" height="719" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/08-engagement-beach.jpg" aria-label="Engagement session on the beach">
+          <img src="images/08-engagement-beach-thumb.jpg" alt="Engagement session on the beach" width="1080" height="720" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/09-wedding-waterfall.jpg" aria-label="Bride and groom by a garden waterfall">
+          <img src="images/09-wedding-waterfall-thumb.jpg" alt="Bride and groom by a garden waterfall" width="1080" height="719" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/10-wedding-modern-hall.jpg" aria-label="Bride and groom in a modern hall with tall windows">
+          <img src="images/10-wedding-modern-hall-thumb.jpg" alt="Bride and groom in a modern hall with tall windows" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/11-engagement-door.jpg" aria-label="Engagement portrait by an old painted door">
+          <img src="images/11-engagement-door-thumb.jpg" alt="Engagement portrait by an old painted door" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/12-wedding-blue.jpg" aria-label="Bride and groom portrait in soft evening light">
+          <img src="images/12-wedding-blue-thumb.jpg" alt="Bride and groom portrait in soft evening light" width="1080" height="720" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/13-wedding-embrace-bw.jpg" aria-label="Black and white wedding portrait, close embrace">
+          <img src="images/13-wedding-embrace-bw-thumb.jpg" alt="Black and white wedding portrait, close embrace" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/14-portrait-bride-bw.jpg" aria-label="Black and white bridal portrait">
+          <img src="images/14-portrait-bride-bw-thumb.jpg" alt="Black and white bridal portrait" width="1080" height="719" loading="eager" decoding="async">
+        </button>
+      </figure>
+      <figure class="shot">
+        <button class="open" type="button" data-full="images/15-portrait-bw.jpg" aria-label="Black and white portrait of a woman">
+          <img src="images/15-portrait-bw-thumb.jpg" alt="Black and white portrait of a woman" width="864" height="1080" loading="eager" decoding="async">
+        </button>
+      </figure>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p class="contact-label">للحجز والاستفسار · Bookings</p>
+    <a class="phone" href="tel:+201226222212">0122 622 2212</a>
+    <div class="links">
+      <a href="https://wa.me/201226222212" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/magdyraafat_photographer/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/magdyraafatphotography" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="place">Heliopolis, Cairo · مصر الجديدة، القاهرة</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="close" type="button" aria-label="Close">&#10005;</button>
+  <button class="prev" type="button" aria-label="Previous">&#8249;</button>
+  <img alt="">
+  <button class="next" type="button" aria-label="Next">&#8250;</button>
+  <div class="count"></div>
+</div>
+
+<script>
+(function () {
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.open'));
+  var lb = document.getElementById('lb');
+  var img = lb.querySelector('img');
+  var count = lb.querySelector('.count');
+  var current = 0;
+
+  function show(i) {
+    current = (i + shots.length) % shots.length;
+    var btn = shots[current];
+    var source = btn.querySelector('img');
+    img.src = btn.getAttribute('data-full');
+    img.alt = source ? source.alt : '';
+    count.textContent = (current + 1) + ' / ' + shots.length;
+  }
+
+  function open(i) {
+    show(i);
+    lb.classList.add('on');
+    document.body.classList.add('locked');
+    lb.querySelector('.close').focus();
+    [current + 1, current - 1].forEach(function (n) {
+      var p = new Image();
+      p.src = shots[(n + shots.length) % shots.length].getAttribute('data-full');
+    });
+  }
+
+  function close() {
+    lb.classList.remove('on');
+    document.body.classList.remove('locked');
+    img.removeAttribute('src');
+  }
+
+  shots.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { open(i); });
+  });
+
+  lb.querySelector('.close').addEventListener('click', close);
+  lb.querySelector('.prev').addEventListener('click', function () { show(current - 1); });
+  lb.querySelector('.next').addEventListener('click', function () { show(current + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(current - 1);
+    else if (e.key === 'ArrowRight') show(current + 1);
+  });
+
+  var x0 = null;
+  lb.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (x0 === null) return;
+    var dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 45) show(current + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+})();
+</script>
+</body>
+</html>
